@@ -1,0 +1,112 @@
+.mk a h2{ background: white;
+color: black;
+text-decoration: none;}
+
+.mk{
+  
+  overflow: hidden;
+  padding:20px 0px 0px 25px;
+  float:left;
+ 
+  
+}
+.m{ 
+  position:relative ;
+  height: 150px;
+  width: 170px;border:10px;
+border-color: red;
+
+}
+  .o{background:black;
+
+  top: 0;
+  display: none;
+  height: 0;
+  position: relative;
+  opacity:0;
+
+    transition: height 500ms ease 0s;
+  width: auto;
+  display: block;
+  opacity:0.8;
+  border:0px;
+  border-radius: 10px;
+ 
+
+}
+.m:hover .o{
+  display: block;
+  height: 100%;
+
+  
+
+}
+.o {
+  bottom: 0;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
+  width: 100%;
+  opacity:0.6; 
+
+}
+
+
+.m {float: left;
+  display: ;
+  
+
+  
+  
+
+
+}
+
+
+.m img{height:150px;
+width:170px;
+border-radius: 10px;
+
+padding: 0px 0px 0px 0px;}
+
+.o1 h2{
+  color: white;
+  opacity: 1;
+ font-weight: bold;
+
+}
+
+.o .o1{display: block;}
+
+
+
+.o .o1 {
+  bottom: 0;
+  position: absolute;
+ bottom: 0;
+  text-align: center;
+  width: 100%;
+
+
+
+}
+ 
+
+
+
+
+
+
+
+
+.mk a h2:link{
+	background-color: white;
+	color:black;
+	text-decoration: none;
+	font-style: normal;
+}
+
+.mk a h2:hover{color:black;
+background: white;
+text-decoration: none;
+font-style: normal;}

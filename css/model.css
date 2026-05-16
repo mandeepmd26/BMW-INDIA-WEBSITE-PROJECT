@@ -1,0 +1,21 @@
+.mid-left-container ul li
+{float:left;
+ background:url(../images/bullet-2.jpg) left top no-repeat;
+ color:#710000; 
+ width:225px; 
+ padding:5px 0px 5px 15px; 
+ margin:6px 0px 6px 10px; 
+ background-position:0px 9px;
+text-decoration: none;
+display:inline;
+}
+
+h2{background:url(../images/divider-2.jpg) bottom no-repeat;
+ display:block;
+ width:280px;
+ margin:0px 0px 10px 0px; 
+ padding:0px 0px 8px 15px; 
+ font-family:Arial, Helvetica, sans-serif; 
+ font-size:18px; 
+ color:#2f1a1a; 
+ font-weight:normal;}
